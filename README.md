@@ -6,6 +6,11 @@ library's search engine (one month, 4.1 million requests), using 30
 behavioural features per session: timing, response codes, page depth,
 file types, referrers, bytes transferred.
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/results-dark.svg">
+  <img src="assets/results-light.svg" alt="Browsing behavior gives most robots away. “no referrer” rule 12.9%; logistic regression 73.4%; gradient boosting 91.4%">
+</picture>
+
 ## Results
 
 From `metrics.json`, written by `python train.py`. Robots are the positive
